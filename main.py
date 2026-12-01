@@ -8,9 +8,13 @@ def main():
     # plot_absences_vs_grades(df)
     # plot_parents_education(df)
     # plot_alcohol_vs_grades(df)
-    plot_grade_progress(df)
+    # plot_grade_progress(df)
 
     print(avgG3(df))
+
+    print(correlation(df))
+# trzeba dataframe opisać, albo funkcja jest obliczeniowa tylko dla G3
+    print(anova_for_G3())
 
 if __name__ == "__main__":
     main()
